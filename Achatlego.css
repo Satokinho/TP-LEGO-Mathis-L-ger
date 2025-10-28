@@ -1,0 +1,10 @@
+html{background-color: lightgray;}
+body{display: flex;
+justify-content: center;}
+div{background-color: white;
+width: 800px;
+height: 900px;
+padding: 50px;}
+body{font-family: sans-serif;}
+
+form input[type="text"], input[type="mail"]{margin-top: 10px;}

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acheter</title>
+    <link rel="stylesheet" href="Achatlego.css">
+</head>
+
+<body>
+    <div id="Container">
+    <header>
+      
+            <h1>LEGO Webstore</h1>
+            <hr>
+            <li><a href="page lego.html" target="_blank">Acceuil</a></li>
+            <li><a href="#Acheter" target="_self">Acheter</a></li>
+            <hr>
+            <H2>Acheter des LEGO</H2>
+            <p>Remplissez le dormulaire ci-dessous pour commander des LEGO !</p>
+    </header>
+
+    <section>
+        <form action="#">
+            <h3>Information personnelles</h3>
+            <p>Civilité</p>
+            <label for="Mr">Mr</label> <input type="radio" name="Civilité" id="Mr radio">
+            <label for="Mme">Mme</label> <input type="radio" name="Civilité" id="Mme radio">
+<br>
+            <label for="nom">Nom :
+                <br> 
+                <input type="text" placeholder="Ici votre nom">
+                <br>
+               
+                <label for="Prénom">Prénom :
+                    <br>
+                    <input type="text" placeholder="Ici votre Prénom">
+                </label>
+            </label>
+            <br>
+            <label for="Mail">Mail : 
+                <br>
+                <input type="text" placeholder="Ici votre Mail">
+            </label>
+        </form>
+    </section>
+    <h3>Information de livraison</h3>
+    <p>Quantité commandée</p>
+
+    <select name="Quantity" id="qty-select">
+        <option value="one-box">1 boite</option>
+        <option value="two-box">2 boite</option>
+        <option value="three-box">3 boite</option>
+        <option value="four-box">4 boite</option>
+    </select>
+    <p>Adresse de livraison</p>
+
+    <textarea placeholder="Votre adresse de livraison" name="delivry adress" id="adress"></textarea>
+
+    <h3>Confirmation</h3>
+    <p><input type="checkbox" name="conditions">J'ai relu ma commande et certifie que ces informations sont correct</p>
+
+    <button> Confirmer la commande</button>
+<hr>
+<a href="#Container">Retour en haut de la page</a>
+</div>
+</body>
+
+</html>
